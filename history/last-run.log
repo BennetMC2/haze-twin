@@ -1,11 +1,11 @@
-[08:53:24] NEA readings
-[08:53:51]   NEA: 185 PSI hours, 185 24-h PM2.5 hours, 185 1-h PM2.5 hours
-[08:53:51] FIRMS hotspots
-[08:53:51]   FIRMS VIIRS_NOAA21_NRT: 94 detections
-[08:53:52]   FIRMS VIIRS_NOAA20_NRT: 101 detections
-[08:53:53]   FIRMS VIIRS_SNPP_NRT: 0 detections
-[08:53:53] GEFS ensemble
-[08:53:55]   GEFS listing 20270101/06: GET failed for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gens/prod/gefs.20270101/06/atmos/pgrb2ap5/: HTTP 403: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+[20:59:48] NEA readings
+[21:00:15]   NEA: 173 PSI hours, 173 24-h PM2.5 hours, 173 1-h PM2.5 hours
+[21:00:15] FIRMS hotspots
+[21:00:15]   FIRMS VIIRS_NOAA21_NRT: 140 detections
+[21:00:16]   FIRMS VIIRS_NOAA20_NRT: 136 detections
+[21:00:17]   FIRMS VIIRS_SNPP_NRT: 0 detections
+[21:00:17] GEFS ensemble
+[21:00:20]   GEFS listing 20270101/18: GET failed for https://nomads.ncep.noaa.gov/pub/data/nccf/com/gens/prod/gefs.20270101/18/atmos/pgrb2ap5/: HTTP 403: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
 <html><head>
 <title>403 Forbidden</title>
 </head><body>
@@ -13,59 +13,59 @@
 <p>You don't have permission to access this resource.</p>
 </body></html>
 
-[08:53:57]   GEFS cycle 2027-01-01 00Z
-[08:54:34]   GEFS downloaded 100/1411 (37s)
-[08:55:12]   GEFS downloaded 200/1411 (75s)
-[08:55:49]   GEFS downloaded 300/1411 (112s)
-[08:56:27]   GEFS downloaded 400/1411 (150s)
-[08:57:04]   GEFS downloaded 500/1411 (187s)
-[08:57:42]   GEFS downloaded 600/1411 (225s)
-[08:58:19]   GEFS downloaded 700/1411 (262s)
-[08:58:57]   GEFS downloaded 800/1411 (300s)
-[08:59:34]   GEFS downloaded 900/1411 (337s)
-[09:00:22]   GEFS downloaded 1000/1411 (385s)
-[09:00:59]   GEFS downloaded 1100/1411 (422s)
-[09:01:36]   GEFS downloaded 1200/1411 (460s)
-[09:02:14]   GEFS downloaded 1300/1411 (497s)
-[09:02:52]   GEFS downloaded 1400/1411 (535s)
-[09:03:01]   GEFS: 1407/1411 files ok
-[09:03:01]   first errors: 2026122818_c00_f006.grb2: GET failed for https://nomads.ncep.noaa.gov/cgi-bin/filter_gefs_atmos_0p50a.pl: HTTP 404: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><ti | 2026122812_c00_f006.grb2: GET failed for https://nomads.ncep.noaa.gov/cgi-bin/filter_gefs_atmos_0p50a.pl: HTTP 404: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><ti | 2026122806_c00_f006.grb2: GET failed for https://nomads.ncep.noaa.gov/cgi-bin/filter_gefs_atmos_0p50a.pl: HTTP 404: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><ti
-[09:03:13]   ECMWF aifs-ens 2027-01-01 00Z: fetching u/v 850 hPa and rain for 50 members, 31 steps
-[09:19:34]   ECMWF aifs-ens: 4600/4600 fields in 976s
-[09:19:37]   ECMWF: 1550/1550 member-steps decoded
-[09:19:37]   merged ECMWF: 56 weather forecasts in total
-[09:19:37]   climate: RONI +2.15 (SON 2026); DMI +0.15 (May 2026)
-[09:19:37] NEA history and past-season analogs
-[09:19:37]   history: backfilled 0 recent days
-[09:19:38] extra sources
-[09:19:38]   airports: 8 with recent reports, 0 reporting haze or smoke
-[09:19:38]   CAMS: 157 hourly PM2.5 values for Singapore
-[09:20:30]   news: 57 recent articles
-[09:20:30]   dryness: Kalimantan 415.8 mm in 30 days, Sumatra 343.2 mm in 30 days
-[09:20:35]   OpenAQ: 0 recent PM2.5 readings in the region
-[09:20:35] t0 2027-01-01T08:00:00+00:00, weather times -74..376 h, 56 members
-[09:20:35] 195 detections -> 83 fire cells
-[09:20:35] back-tracing from Singapore
-[09:20:35]   traced member 1/56
-[09:20:37]   traced member 9/56
-[09:20:39]   traced member 17/56
-[09:20:42]   traced member 25/56
-[09:20:44]   traced member 33/56
-[09:20:46]   traced member 41/56
-[09:20:48]   traced member 49/56
-[09:20:50]   traced member 56/56
-[09:20:50] wrote /home/runner/work/haze-twin/haze-twin/site/data/inputs.json (3.65 MB) in 1646.9 s
-[09:20:51] back-tracing from Kuala Lumpur (31 forecasts); reading PM2.5 7.7 at Kuala Lumpur
-[09:21:01]   CAMS: 157 hourly PM2.5 values for Kuala Lumpur
-[09:21:01] back-tracing from Penang (31 forecasts); reading PM2.5 4.7 at Minden, Pulau Pinang, Malaysia
-[09:21:10]   CAMS: 157 hourly PM2.5 values for Penang
-[09:21:10] back-tracing from Johor Bahru (31 forecasts); reading PM2.5 3.6 at Larkin Lama, Johor, Malaysia
-[09:21:19]   CAMS: 157 hourly PM2.5 values for Johor Bahru
-[09:21:19] home cities written: kl, penang, jb
-engine: 100000 futures in 9.7s, effective sample 22532, anchored true
-national now 40, clear by Thu 7 Jan: 100%
+[21:00:21]   GEFS cycle 2027-01-01 12Z
+[21:00:58]   GEFS downloaded 100/1411 (37s)
+[21:01:36]   GEFS downloaded 200/1411 (75s)
+[21:02:14]   GEFS downloaded 300/1411 (113s)
+[21:02:52]   GEFS downloaded 400/1411 (151s)
+[21:03:30]   GEFS downloaded 500/1411 (189s)
+[21:04:08]   GEFS downloaded 600/1411 (226s)
+[21:04:45]   GEFS downloaded 700/1411 (264s)
+[21:05:23]   GEFS downloaded 800/1411 (301s)
+[21:06:00]   GEFS downloaded 900/1411 (339s)
+[21:06:38]   GEFS downloaded 1000/1411 (377s)
+[21:07:15]   GEFS downloaded 1100/1411 (414s)
+[21:07:53]   GEFS downloaded 1200/1411 (452s)
+[21:08:30]   GEFS downloaded 1300/1411 (489s)
+[21:09:09]   GEFS downloaded 1400/1411 (527s)
+[21:09:15]   GEFS: 1409/1411 files ok
+[21:09:15]   first errors: 2026122818_c00_f006.grb2: GET failed for https://nomads.ncep.noaa.gov/cgi-bin/filter_gefs_atmos_0p50a.pl: HTTP 404: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><ti | 2026122812_c00_f006.grb2: GET failed for https://nomads.ncep.noaa.gov/cgi-bin/filter_gefs_atmos_0p50a.pl: HTTP 404: <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><ti
+[21:09:23]   ECMWF aifs-ens 2027-01-01 12Z: fetching u/v 850 hPa and rain for 50 members, 31 steps
+[21:18:11]   ECMWF aifs-ens: 4600/4600 fields in 524s
+[21:18:14]   ECMWF: 1550/1550 member-steps decoded
+[21:18:14]   merged ECMWF: 56 weather forecasts in total
+[21:18:15]   climate: RONI +2.15 (SON 2026); DMI +0.15 (May 2026)
+[21:18:15] NEA history and past-season analogs
+[21:18:15]   history: backfilled 1 recent days
+[21:18:15] extra sources
+[21:18:15]   airports: 8 with recent reports, 0 reporting haze or smoke
+[21:18:16]   CAMS: 168 hourly PM2.5 values for Singapore
+[21:18:31]   news: 54 recent articles
+[21:18:31]   dryness: Kalimantan 415.8 mm in 30 days, Sumatra 343.2 mm in 30 days
+[21:18:37]   OpenAQ: 0 recent PM2.5 readings in the region
+[21:18:37] t0 2027-01-01T20:00:00+00:00, weather times -86..376 h, 56 members
+[21:18:37] 276 detections -> 107 fire cells
+[21:18:37] back-tracing from Singapore
+[21:18:37]   traced member 1/56
+[21:18:40]   traced member 9/56
+[21:18:42]   traced member 17/56
+[21:18:45]   traced member 25/56
+[21:18:48]   traced member 33/56
+[21:18:50]   traced member 41/56
+[21:18:53]   traced member 49/56
+[21:18:55]   traced member 56/56
+[21:18:55] wrote /home/runner/work/haze-twin/haze-twin/site/data/inputs.json (3.66 MB) in 1148.0 s
+[21:18:56] back-tracing from Kuala Lumpur (31 forecasts); reading PM2.5 4.3 at Kuala Lumpur
+[21:19:06]   CAMS: 168 hourly PM2.5 values for Kuala Lumpur
+[21:19:07] back-tracing from Penang (31 forecasts); reading PM2.5 18.2 at Minden, Pulau Pinang, Malaysia
+[21:19:17]   CAMS: 168 hourly PM2.5 values for Penang
+[21:19:18] back-tracing from Johor Bahru (31 forecasts); reading PM2.5 4.0 at Larkin Lama, Johor, Malaysia
+[21:19:28]   CAMS: 168 hourly PM2.5 values for Johor Bahru
+[21:19:28] home cities written: kl, penang, jb
+engine: 100000 futures in 11.8s, effective sample 9248, anchored true
+national now 34, clear by Thu 7 Jan: 100%
 classes: Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0% | Best case 10% | Worst case 10%
-days p50: Sat 2 Jan 43, Sun 3 Jan 42, Mon 4 Jan 43, Tue 5 Jan 40, Wed 6 Jan 39, Thu 7 Jan 40, Fri 8 Jan 38, Sat 9 Jan 38, Sun 10 Jan 38, Mon 11 Jan 38, Tue 12 Jan 38, Wed 13 Jan 38, Thu 14 Jan 38, Fri 15 Jan 39, Sat 16 Jan 38
-Kuala Lumpur: now 32, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
-Penang: now 20, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
-Johor Bahru: now 15, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
+days p50: Sat 2 Jan 39, Sun 3 Jan 36, Mon 4 Jan 37, Tue 5 Jan 36, Wed 6 Jan 34, Thu 7 Jan 33, Fri 8 Jan 34, Sat 9 Jan 33, Sun 10 Jan 33, Mon 11 Jan 34, Tue 12 Jan 33, Wed 13 Jan 33, Thu 14 Jan 34, Fri 15 Jan 33, Sat 16 Jan 33, Sun 17 Jan 33
+Kuala Lumpur: now 18, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
+Penang: now 57, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
+Johor Bahru: now 17, Stays clear 100% | Brief haze 0% | Haze returns 0% | Heavy haze 0%
